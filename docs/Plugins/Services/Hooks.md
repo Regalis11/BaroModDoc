@@ -34,6 +34,8 @@ Hooks are callbacks that get called at specific points in the game. Register one
 | [`PluginModifyRequiredNPCConversationFlags`](#pluginmodifyrequirednpcconversationflags)                   | Can be used to modify the mandatory conversation flags for the given situation. Used to e.g. enforce the EnterOutpost NPC conversations when entering an outpost.                                                                                                    |
 | [`PluginModifyCharacterSpecificNPCConversationFlags`](#pluginmodifycharacterspecificnpcconversationflags) | Can be used to modify the conversation flags assigned to a specific NPC, to add support for custom conversations in specific situations.                                                                                                                             |
 | [`PluginSelectHighestSubmarineTierAvailable`](#pluginselecthighestsubmarinetieravailable)                 | Overrides the maximum submarine tier available for a location type. Return a value between 1 and 3 to set the highest available tier, or return -1 to use the default tier selection logic.                                                                          |
+| [`PluginHumanCPRSuccessDelegate`](#pluginhumancprsuccessdelegate)                                         | Called when a human successfully performs CPR on another character.                                                                                                                                                                                                  |
+| [`PluginHumanCPRFailedDelegate`](#pluginhumancprfaileddelegate)                                           | Called when a human fails to perform CPR on another character.                                                                                                                                                                                                       |
 | [`PluginCrewChangedDelegate`](#plugincrewchangeddelegate)                                                 | Called when a character is added to or removed from the crew on the client side. This is called after the crew change network event is processed.                                                                                                                    |
 | [`PluginHandleEscapeKeyDelegate`](#pluginhandleescapekeydelegate)                                         | Called when the ESC key is pressed, before the default ESC handling logic. Return true to prevent the default ESC handling from running.                                                                                                                             |
 | [`PluginGameModeDrawDelegate`](#plugingamemodedrawdelegate)                                               | Called when the game mode overlays are drawn in `Draw`.                                                                                                                                                                                                              |
@@ -383,6 +385,26 @@ public delegate int PluginSelectHighestSubmarineTierAvailable(
 ```
 
 Overrides the maximum submarine tier available for a location type. Return a value between 1 and 3 to set the highest available tier, or return -1 to use the default tier selection logic.
+
+## PluginHumanCPRSuccessDelegate
+
+```cs
+public delegate void PluginHumanCPRSuccessDelegate(
+    HumanoidAnimController humanAnimController,
+    Character target)
+```
+
+Called when a human successfully performs CPR on another character.
+
+## PluginHumanCPRFailedDelegate
+
+```cs
+public delegate void PluginHumanCPRFailedDelegate(
+    HumanoidAnimController humanAnimController,
+    Character target)
+```
+
+Called when a human fails to perform CPR on another character.
 
 ## PluginCrewChangedDelegate
 
