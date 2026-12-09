@@ -3,14 +3,21 @@
 
 ## Attributes
 
-This component supports the attributes defined in: [ItemComponent](ItemComponent.md)
+| Attribute                            | Type   | Default value | Description                                                                                                                                                                                                     |
+|--------------------------------------|--------|---------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| MaxOxygenFlowToOtherVents            | float  | 0.0           |                                                                                                                                                                                                                 |
+| ShouldOxygenFlowToHull               | bool   | true          | Should oxygen from the vent increase the oxygen level of the hull it is in?                                                                                                                                     |
+| FixedOxygenConsumptionFromOtherVents | float  | 0.0           | Makes the vent pull a fixed amount of oxygen from linked vents, regardless of this vent's hull oxygen level.                                                                                                    |
+| LinkWithOtherVentsIdOrTag            | string | ""            | Automatically links any vents that have the specified tag or id when this item spawns. Note that any previous links are cleared, meaning that manually placed links done through the submarine editor are lost. |
+
+This component also supports the attributes defined in: [ItemComponent](ItemComponent.md)
 
 
 ## Example
 ```xml
-<Item identifier="vent" tags="vent" category="Machine" interactdistance="0" linkable="true" allowedlinks="oxygenerator" scale="0.5">
-  <Vent>
-    <sound file="Content/Items/OxygenGenerator/Ventilation.ogg" type="OnActive" range="400.0" volumeproperty="OxygenFlow" volume="0.0005f" loop="true" />
+<Item identifier="intakevent" tags="intakevent" width="143" height="143" category="Machine" linkable="true" allowedlinks="vent,oxygentankrefiller" scale="0.5">
+  <Vent MaxOxygenFlowToOtherVents="10000" LinkWithOtherVentsIdOrTag="vent,oxygentankrefiller">
+    <Upgrade gameversion="1.15.19.0" LinkWithOtherVentsIdOrTag="vent,oxygentankrefiller" />
   </Vent>
   [...]
 </Item>

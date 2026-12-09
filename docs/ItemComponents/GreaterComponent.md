@@ -17,6 +17,7 @@ This component supports the attributes defined in: [EqualsComponent](EqualsCompo
     <input name="signal_in2" displayname="connection.signalinx~[num]=2" />
     <output name="signal_out" displayname="connection.signalout" />
     <input name="set_output" displayname="connection.setoutput" />
+    <input name="set_falseoutput" displayname="connection.setfalseoutput" />
   </ConnectionPanel>
   [...]
 </Item>

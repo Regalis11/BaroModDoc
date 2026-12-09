@@ -24,8 +24,8 @@ This component also supports the attributes defined in: [Powered](Powered.md), [
     <sound file="Content/Items/Command/SonarPing.ogg" type="OnUse" range="1000.0" />
     <sound file="Content/Items/Command/SonarPing2.ogg" type="OnUse" range="1000.0" />
     <StatusEffect type="OnUse" target="This">
-      <sound file="Content/Items/Command/SonarPingFar.ogg" type="OnUse" range="6000.0" volume="0.8" />
-      <sound file="Content/Items/Command/SonarPingFar2.ogg" type="OnUse" range="6000.0" volume="0.8" />
+      <sound file="Content/Items/Command/SonarPingFar.ogg" range="6000.0" volume="0.8" />
+      <sound file="Content/Items/Command/SonarPingFar2.ogg" range="6000.0" volume="0.8" />
     </StatusEffect>
     <PingCircle texture="Content/Items/Command/pingCircle.png" origin="0.5,0.5" />
     <DirectionalPingCircle texture="Content/Items/Command/directionalPingCircle.png" origin="0.0,0.5" />

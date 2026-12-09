@@ -28,10 +28,9 @@ This component also supports the attributes defined in: [Powered](Powered.md), [
   <PowerContainer capacity="2000.0" maxrechargespeed="500.0" maxoutput="1000.0" canbeselected="true" indicatorposition="21,12" indicatorsize="54,35" ishorizontal="true" msg="ItemMsgInteractSelect">
     <GuiFrame relativesize="0.25,0.23" minsize="350,200" anchor="Center" style="ItemUI" />
     <!--minsize="350,250" maxsize="420,300"-->
-    <StatusEffect type="OnActive" targettype="Contained" targets="loadable" Condition="2.0" comparison="and">
+    <StatusEffect type="OnActive" targettype="Contained" targets="loadable" Condition="2.0">
       <!-- the statuseffect targets the contained item (a battery cell that's being charged), but the conditional targets the container (this battery) -->
       <Conditional ChargePercentage="gt 0.01" targetcontainer="true" targetitemcomponent="PowerContainer" />
-      <Conditional OutputDisabled="false" targetcontainer="true" targetitemcomponent="PowerContainer" />
     </StatusEffect>
   </PowerContainer>
   <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">

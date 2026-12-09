@@ -9,8 +9,9 @@
 | FadeOutRange       | float | 50              | The range within which the health info texts fades out.                      |
 | ThermalGoggles     | bool  | false           |                                                                              |
 | DebugWiring        | bool  | false           |                                                                              |
+| ShowPlantInfo      | bool  | false           |                                                                              |
 | ShowDeadCharacters | bool  | true            |                                                                              |
-| ShowTexts          | bool  | true            |                                                                              |
+| ShowTexts          | bool  | true            | Shows the detailed character health state info.                              |
 | OverlayColor       | Color | "72,119,72,120" |                                                                              |
 
 This component also supports the attributes defined in: [ItemComponent](ItemComponent.md)

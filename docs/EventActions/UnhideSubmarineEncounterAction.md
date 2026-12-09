@@ -1,0 +1,7 @@
+# UnhideSubmarineEncounterAction
+
+
+## Attributes
+
+
+

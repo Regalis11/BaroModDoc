@@ -7,6 +7,7 @@
 |---------------|-------|---------------|---------------------------------------------------|
 | Range         | float | 0             | The distance at which the item can spray walls.   |
 | SprayStrength | float | 1             | How fast the item changes the color of the walls. |
+| CleanStrength | float | 10            | How fast the item cleans dirty walls.             |
 
 This component also supports the attributes defined in: [RangedWeapon](RangedWeapon.md), [ItemComponent](ItemComponent.md)
 
@@ -14,10 +15,11 @@ This component also supports the attributes defined in: [RangedWeapon](RangedWea
 ## Example
 ```xml
 <Item identifier="sprayer" category="Equipment" Tags="smallitem,tool,mountableweapon" cargocontaineridentifier="metalcrate" Scale="0.5" impactsoundtag="impact_metal_light">
-  <Sprayer barrelpos="34,8" spread="0" unskilledspread="0" drawhudwhenequipped="true" crosshairscale="0.1" spraystrength="6.0" range="300">
+  <Sprayer barrelpos="34,8" spread="0" unskilledspread="0" drawhudwhenequipped="true" crosshairscale="0.1" spraystrength="6.0" cleanstrength="50" range="300">
     <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
     <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
     <ParticleEmitter particle="spray" velocitymin="500.0" velocitymax="650.0" particlespersecond="100" />
+    <ParticleEmitterHitPosition particle="sprayhit" particlespersecond="20" />
     <RequiredItems items="ethanol, paint" type="Contained" msg="ItemMsgPaintOrCleaningAgentRequired" />
     <sound file="Content/Items/Tools/Sprayer.ogg" type="OnUse" range="500.0" loop="true" />
     <!--When containing paint, reduce its condition by 1.5 when used-->

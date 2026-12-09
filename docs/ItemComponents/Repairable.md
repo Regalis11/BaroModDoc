@@ -5,6 +5,7 @@
 
 | Attribute                        | Type   | Default value | Description                                                                                                                                                                                                                                                          |
 |----------------------------------|--------|---------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| CauseDeterioration               | bool   | false         | Setting this to true (e.g. continuously with a status effect) makes the item deteriorate for a short while, like it would when actively used.                                                                                                                        |
 | DeteriorationSpeed               | float  | 0             | How fast the condition of the item deteriorates per second.                                                                                                                                                                                                          |
 | MinDeteriorationDelay            | float  | 0             | Minimum initial delay before the item starts to deteriorate.                                                                                                                                                                                                         |
 | MaxDeteriorationDelay            | float  | 0             | Maximum initial delay before the item starts to deteriorate.                                                                                                                                                                                                         |
@@ -26,16 +27,16 @@ This component also supports the attributes defined in: [ItemComponent](ItemComp
 
 ## Example
 ```xml
-<Item identifier="op_researchterminal" tags="geneticresearchstation" width="494" height="297" texturescale="1.0,1.0" scale="0.5" category="Machine">
+<Item identifier="op_researchterminal" tags="geneticresearchstation" width="494" height="297" texturescale="1.0,1.0" scale="0.5" category="Machine" GrabWhenSelected="false">
   <Repairable selectkey="Action" header="electricalrepairsheader" deteriorationspeed="0.0" canbeselected="true" RepairThreshold="80" fixDurationHighSkill="5" fixDurationLowSkill="25" msg="ItemMsgRepairScrewdriver" hudpriority="10">
     <GuiFrame relativesize="0.2,0.16" minsize="400,180" maxsize="480,280" anchor="Center" relativeoffset="0.0,0.27" style="ItemUI" />
     <RequiredSkill identifier="electrical" level="80" />
     <RequiredItem items="screwdriver" type="Equipped" />
     <ParticleEmitter particle="spark" particleamount="5" emitinterval="2" particlespersecond="5" anglemax="360" distancemax="30" velocitymin="100" velocitymax="500" scalemin="0.5" scalemax="1" mincondition="0.0" maxcondition="15.0" />
   </Repairable>
-  <Deconstructor canbeselected="true" showoutput="false" powerconsumption="500.0" deconstructitemssimultaneously="true" msg="ItemMsgInteractSelect" activatebuttontext="researchstation.invalidinput" infotext="researchstation.empty.infotext" infoareawidth="0.7">
-    <GuiFrame relativesize="0.25,0.3" style="ItemUI" anchor="Center" />
-    <sound file="Content/Items/Fabricators/Deconstructor.ogg" type="OnActive" range="1000.0" loop="true" />
+  <Deconstructor canbeselected="true" showoutput="false" powerconsumption="500.0" deconstructitemssimultaneously="true" msg="ItemMsgInteractSelect" activatebuttontext="researchstation.invalidinput" infotext="researchstation.empty.infotext" infoareawidth="0.5">
+    <GuiFrame relativesize="0.3,0.3" style="ItemUI" anchor="Center" />
+    <sound file="Content/Items/Genetic/MACHINERY_researchStationLoop.ogg" type="OnActive" range="1000.0" volumeproperty="RelativeVoltage" loop="true" />
     <poweronsound file="Content/Items/PowerOnLight3.ogg" range="600" loop="false" />
     <StatusEffect type="InWater" target="This" condition="-0.5" />
   </Deconstructor>

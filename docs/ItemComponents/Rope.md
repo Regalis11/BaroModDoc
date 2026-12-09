@@ -10,7 +10,7 @@
 | TargetPullForce                 | float   | 0                 | How much force is applied to pull the target the rope is attached to.                                                                            |
 | SourcePullForce                 | float   | 0                 | How much force is applied to pull the source the rope is attached to.                                                                            |
 | MaxLength                       | float   | 1000              | How far the source item can be from the projectile until the rope breaks.                                                                        |
-| MinPullDistance                 | float   | 200               | At which distance the user stops pulling the target?                                                                                             |
+| MinPullDistance                 | float   | 200               | At which distance the pull forces stop being applied?                                                                                            |
 | MaxAngle                        | float   | 360               | The maximum angle from the source to the target until the rope breaks.                                                                           |
 | SnapOnCollision                 | bool    | true              | Should the rope snap when it collides with a structure/submarine (if not, it will just go through it).                                           |
 | SnapWhenNotAimed                | bool    | true              | Should the rope snap when the character drops the aim?                                                                                           |

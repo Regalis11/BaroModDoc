@@ -19,7 +19,7 @@ This component also supports the attributes defined in: [Powered](Powered.md), [
 ```xml
 <Item identifier="shuttlenavterminal" tags="command,navterminal,secondarynavterminal" linkable="true" allowedlinks="statusmonitor" category="Machine,Electrical" scale="0.5" damagedbyexplosions="true" explosiondamagemultiplier="0.2" GrabWhenSelected="true">
   <Steering minvoltage="0.5" canbeselected="true" powerconsumption="10" linkuitocomponent="Sonar" msg="ItemMsgInteractSelect" allowuioverlap="true" hudlayer="-1">
-    <GuiFrame relativesize="0.55,0.59" anchor="Center" style="OuterGlow" color="0,0,0,0.8" relativeoffset="0.1,-0.05" draggable="false" />
+    <GuiFrame relativesize="0.55,0.59" anchor="Center" style="OuterGlow" color="0,0,0,0.8" relativeoffset="0.14,-0.05" draggable="false" />
     <StatusEffect type="InWater" target="This" condition="-0.5" />
     <MaintainPosIndicator texture="Content/Items/Command/NavUI.png" sourcerect="50,0,60,61" />
     <MaintainPosOriginIndicator texture="Content/Items/Command/NavUI.png" sourcerect="0,0,50,54" />
@@ -27,12 +27,12 @@ This component also supports the attributes defined in: [Powered](Powered.md), [
     <poweronsound file="Content/Items/PowerOnLight2.ogg" range="1000" loop="false" />
   </Steering>
   <Sonar canbeselected="true" powerconsumption="100" displaybordersize="-0.1" allowuioverlap="true" hudlayer="-2">
-    <GuiFrame relativesize="0.55,0.59" anchor="Center" relativeoffset="0.1,-0.05" draggable="false" />
+    <GuiFrame relativesize="0.55,0.59" anchor="Center" relativeoffset="0.14,-0.05" draggable="false" />
     <sound file="Content/Items/Command/SonarPing.ogg" type="OnUse" range="1000.0" />
     <sound file="Content/Items/Command/SonarPing2.ogg" type="OnUse" range="1000.0" />
     <StatusEffect type="OnUse" target="This">
-      <sound file="Content/Items/Command/SonarPingFar.ogg" type="OnUse" range="6000.0" volume="0.8" />
-      <sound file="Content/Items/Command/SonarPingFar2.ogg" type="OnUse" range="6000.0" volume="0.8" />
+      <sound file="Content/Items/Command/SonarPingFar.ogg" range="6000.0" volume="0.8" />
+      <sound file="Content/Items/Command/SonarPingFar2.ogg" range="6000.0" volume="0.8" />
     </StatusEffect>
     <PingCircle texture="Content/Items/Command/pingCircle.png" origin="0.5,0.5" />
     <DirectionalPingCircle texture="Content/Items/Command/directionalPingCircle.png" origin="0.0,0.5" />

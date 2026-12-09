@@ -5,30 +5,30 @@
 
 | Attribute                 | Type  | Default value | Description                                                                                                                                          |
 |---------------------------|-------|---------------|------------------------------------------------------------------------------------------------------------------------------------------------------|
-| PowerOn                   | bool  | false         |                                                                                                                                                      |
-| LastUserWasPlayer         | bool  | false         |                                                                                                                                                      |
-| MaxPowerOutput            | float | 10000         | How much power (kW) the reactor generates when operating at full capacity.                                                                           |
 | MeltdownDelay             | float | 120           | How long the temperature has to stay critical until a meltdown occurs.                                                                               |
 | FireDelay                 | float | 30            | How long the temperature has to stay critical until the reactor catches fire.                                                                        |
 | Temperature               | float | 0             | Current temperature of the reactor (0% - 100%). Indended to be used by StatusEffect conditionals.                                                    |
 | FissionRate               | float | 0             | Current fission rate of the reactor (0% - 100%). Intended to be used by StatusEffect conditionals (setting the value from XML is not recommended).   |
 | TurbineOutput             | float | 0             | Current turbine output of the reactor (0% - 100%). Intended to be used by StatusEffect conditionals (setting the value from XML is not recommended). |
-| FuelConsumptionRate       | float | 0.2           | How fast the condition of the contained fuel rods deteriorates per second.                                                                           |
 | TemperatureCritical       | bool  | false         | Is the temperature currently critical. Intended to be used by StatusEffect conditionals (setting the value from XML has no effect).                  |
-| AutoTemp                  | bool  | false         | Is the automatic temperature control currently on. Indended to be used by StatusEffect conditionals (setting the value from XML is not recommended). |
-| AvailableFuel             | float | 0             |                                                                                                                                                      |
-| Load                      | float | 0             |                                                                                                                                                      |
 | TargetFissionRate         | float | 0             |                                                                                                                                                      |
 | TargetTurbineOutput       | float | 0             |                                                                                                                                                      |
 | CorrectTurbineOutput      | float | 0             |                                                                                                                                                      |
 | ExplosionDamagesOtherSubs | bool  | true          |                                                                                                                                                      |
+| PowerOn                   | bool  | false         |                                                                                                                                                      |
+| LastUserWasPlayer         | bool  | false         |                                                                                                                                                      |
+| MaxPowerOutput            | float | 10000         | How much power (kW) the reactor generates when operating at full capacity.                                                                           |
+| FuelConsumptionRate       | float | 0.2           | How fast the condition of the contained fuel rods deteriorates per second.                                                                           |
+| AutoTemp                  | bool  | false         | Is the automatic temperature control currently on. Indended to be used by StatusEffect conditionals (setting the value from XML is not recommended). |
+| AvailableFuel             | float | 0             |                                                                                                                                                      |
+| Load                      | float | 0             |                                                                                                                                                      |
 
 This component also supports the attributes defined in: [Powered](Powered.md), [ItemComponent](ItemComponent.md)
 
 
 ## Example
 ```xml
-<Item nameidentifier="reactor1" identifier="outpostreactor" tags="reactor" type="Reactor" linkable="true" category="Machine" damagedbyexplosions="true" scale="0.5" explosiondamagemultiplier="0.2">
+<Item nameidentifier="reactor1" identifier="outpostreactor" tags="reactor,donttakeitems" type="Reactor" linkable="true" category="Machine" damagedbyexplosions="true" scale="0.5" explosiondamagemultiplier="0.2">
   <Reactor canbeselected="true" firedelay="20" meltdowndelay="120" maxpoweroutput="20000" fuelconsumptionrate="0.2" vulnerabletoemp="false" msg="ItemMsgInteractSelect">
     <StatusEffect type="InWater" target="This" condition="-0.5">
       <Conditional condition="gt 10" />
@@ -59,10 +59,10 @@ This component also supports the attributes defined in: [Powered](Powered.md), [
       <Sprite name="TempRangeIndicator" texture="Content/UI/UIAtlasDevices.png" sourcerect="31,614,52,25" origin="0.5,0.5" size="0.6,0.6" />
     </TempRangeIndicator>
     <RequiredSkill identifier="electrical" level="50" />
-    <RequiredItem items="idcard" type="Picked" msg="ItemMsgUnauthorizedAccess" ignoreineditor="true" />
+    <RequiredItem items="" type="Picked" msg="ItemMsgUnauthorizedAccess" ignoreineditor="true" />
     <sound file="Content/Items/Reactor/Reactor.ogg" type="OnActive" range="2000.0" volumeproperty="FissionRate" volume="0.02" loop="true" />
     <StatusEffect type="OnBroken" target="This" FissionRate="0.0" disabledeltatime="true">
-      <sound file="Content/Items/Weapons/ExplosionLarge2.ogg" type="OnUse" volume="10" selectionmode="Random" range="50000" dontmuffle="true" />
+      <sound file="Content/Items/Weapons/ExplosionLarge2.ogg" volume="10" selectionmode="Random" range="50000" dontmuffle="true" />
       <sound file="Content/Items/Weapons/ExplosionDebris5.ogg" range="8000" />
       <Explosion range="750" ballastfloradamage="1000" structuredamage="300" itemdamage="500" force="25.0" camerashake="0" debris="true" flashrange="10000" flashduration="5.0" screencolor="255,255,255,255" screencolorrange="5000" screencolorduration="3.0" decal="explosion" decalsize="1">
         <Affliction identifier="explosiondamage" strength="500" />
@@ -98,7 +98,7 @@ This component also supports the attributes defined in: [Powered](Powered.md), [
       <StatusEffect type="OnUse" target="This">
         <ParticleEmitter particle="smoke" particlespersecond="2" scalemin="1" scalemax="2.5" anglemax="360" velocitymin="-50" velocitymax="50" mincondition="15.0" maxcondition="50.0" />
         <ParticleEmitter particle="swirlysmoke" particlespersecond="3" scalemin="1" scalemax="2" anglemin="0" anglemax="360" velocitymin="0" velocitymax="10" />
-        <sound file="Content/Items/Reactor/ReactorOverheatAlarm.ogg" type="OnUse" range="10000.0" loop="true" volume="1.0" />
+        <sound file="Content/Items/Reactor/ReactorOverheatAlarm.ogg" range="10000.0" loop="true" volume="1.0" />
       </StatusEffect>
     </output>
     <output name="power_value_out" displayname="connection.powervalueout" />
@@ -112,7 +112,7 @@ This component also supports the attributes defined in: [Powered](Powered.md), [
     <SlotIcon slotindex="1" texture="Content/UI/StatusMonitorUI.png" sourcerect="192,448,64,64" origin="0.5,0.5" />
     <SlotIcon slotindex="2" texture="Content/UI/StatusMonitorUI.png" sourcerect="192,448,64,64" origin="0.5,0.5" />
     <SlotIcon slotindex="3" texture="Content/UI/StatusMonitorUI.png" sourcerect="192,448,64,64" origin="0.5,0.5" />
-    <RequiredItem items="idcard" type="Picked" msg="ItemMsgUnauthorizedAccess" ignoreineditor="true" />
+    <RequiredItem items="" type="Picked" msg="ItemMsgUnauthorizedAccess" ignoreineditor="true" />
     <Containable items="fuelrod">
       <StatusEffect type="OnContaining" target="This" AvailableFuel="80.0" disabledeltatime="true" />
     </Containable>
@@ -128,6 +128,11 @@ This component also supports the attributes defined in: [Powered](Powered.md), [
     <Containable items="huskfigurine">
       <StatusEffect type="OnContaining" target="This" AvailableFuel="0" disabledeltatime="true" />
     </Containable>
+    <!-- not needed by the vanilla game, but can be used by mods to add custom fuel rods with this tag. The custom items can also modify the AvailableFuel of the reactor themselves, e.g.
+        <StatusEffect type="OnContained" target="Parent" AvailableFuel="100.0" disabledeltatime="true" />
+      -->
+    <Containable items="reactorfuel" />
+    <Containable items="reactoritem" />
   </ItemContainer>
   [...]
 </Item>

@@ -10,6 +10,7 @@
 | ReloadSkillRequirement               | float   | 0             | Weapons skill requirement to reload at normal speed.                                                                                                     |
 | ReloadNoSkill                        | float   | 1             | Reload time at 0 skill level. Reload time scales with skill level up to the Weapons skill requirement.                                                   |
 | HoldTrigger                          | bool    | false         | Tells the AI to hold the trigger down when it uses this weapon                                                                                           |
+| AIHoldAimTimer                       | float   | 0             | Tells the AI to keep aiming for this duration after firing the weapon.                                                                                   |
 | ProjectileCount                      | int     | 1             | How many projectiles the weapon launches when fired once.                                                                                                |
 | Spread                               | float   | 0             | Random spread applied to the firing angle of the projectiles when used by a character with sufficient skills to use the weapon (in degrees).             |
 | UnskilledSpread                      | float   | 0             | Random spread applied to the firing angle of the projectiles when used by a character with insufficient skills to use the weapon (in degrees).           |

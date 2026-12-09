@@ -21,7 +21,7 @@ This component also supports the attributes defined in: [ItemComponent](ItemComp
     <WireConnectorSprite texture="Content/UI/UIAtlasDevices.png" sourcerect="69,3,45,85" origin="0.5,0.27" />
     <ConnectionScrewSprite texture="Content/UI/UIAtlasDevices.png" sourcerect="88,92,45,45" origin="0.5,0.5" />
   </CircuitBox>
-  <Holdable selectkey="Select" pickkey="Use" slots="Any,RightHand,LeftHand" msg="ItemMsgDetachWrench" MsgWhenDropped="ItemMsgPickupSelect" PickingTime="5.0" aimpos="85,-10" handle1="0,0" attachable="true" aimable="true">
+  <Holdable selectkey="Select" pickkey="Use" slots="Any,RightHand,LeftHand" msg="ItemMsgDetachWrench" MsgWhenDropped="ItemMsgPickupSelect" PickingTime="5.0" aimpos="85,-10" handle1="0,0" attachable="true" AllowInGameSpriteDepthEditing="true" aimable="true">
     <RequiredItem items="wrench,deattachtool" excludeditems="multitool" type="Equipped" />
   </Holdable>
   <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
@@ -43,6 +43,16 @@ This component also supports the attributes defined in: [ItemComponent](ItemComp
     <output name="signal_out6" displayname="connection.signaloutx~[num]=6" />
     <output name="signal_out7" displayname="connection.signaloutx~[num]=7" />
     <output name="signal_out8" displayname="connection.signaloutx~[num]=8" />
+    <!--
+      4 new input/output pins added later after the release of the circuit box.
+      We can't add them in proper order because connection panels are loaded based
+      on pin order, so changing the order of old pins would break backwards compatibility.
+      So instead the new pins are added at the end, and the 0 pins are overwritten to order -1 (first pin is order num 0)
+      -->
+    <input name="signal_in0" displayname="connection.signalinx~[num]=0" displayorderoverride="-1" />
+    <input name="signal_in9" displayname="connection.signalinx~[num]=9" />
+    <output name="signal_out0" displayname="connection.signaloutx~[num]=0" displayorderoverride="-1" />
+    <output name="signal_out9" displayname="connection.signaloutx~[num]=9" />
   </ConnectionPanel>
   <ItemContainer capacity="64" maxstacksize="1" canbeselected="false" allowdraganddrop="false" drawinventory="false" QuickUseMovesItemsInside="false">
     <Containable items="circuitboxcomponent" />

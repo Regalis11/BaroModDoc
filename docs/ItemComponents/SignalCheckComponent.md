@@ -20,10 +20,11 @@ This component also supports the attributes defined in: [ItemComponent](ItemComp
   <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
     <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
     <RequiredItem items="screwdriver" type="Equipped" />
-    <input name="signal_in" displayname="connection.signalin" />
-    <input name="set_output" displayname="connection.setoutput" />
-    <input name="set_targetsignal" displayname="connection.settargetsignal" />
+    <input name="signal_in" displayname="connection.signalin" displayorderoverride="0" />
+    <input name="set_output" displayname="connection.setoutput" displayorderoverride="1" />
+    <input name="set_targetsignal" displayname="connection.settargetsignal" displayorderoverride="3" />
     <output name="signal_out" displayname="connection.signalout" />
+    <input name="set_falseoutput" displayname="connection.setfalseoutput" displayorderoverride="2" />
   </ConnectionPanel>
   [...]
 </Item>

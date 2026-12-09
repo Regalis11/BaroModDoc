@@ -11,6 +11,7 @@ Checks whether an arbitrary condition is met. The conditionals work the same way
 | ApplyTagToLinkedHulls | Identifier                              | ""            | A tag to apply to the hull the target is currently in when the check succeeds, as well as all the hulls linked to it.       |
 | ApplyTagToHull        | Identifier                              | ""            | A tag to apply to the hull the target is currently in when the check succeeds.                                              |
 | ApplyTagToTarget      | Identifier                              | ""            | Tag to apply to the target (or all targets if there's multiple) when the check succeeds.                                    |
+| FailIfTargetNotFound  | bool                                    | true          | Should the check fail if no targets matching the specified tag are found?                                                   |
 
 
 

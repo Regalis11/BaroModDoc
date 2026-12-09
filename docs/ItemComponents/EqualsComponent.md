@@ -3,12 +3,14 @@
 
 ## Attributes
 
-| Attribute       | Type   | Default value | Description                                                                                                          |
-|-----------------|--------|---------------|----------------------------------------------------------------------------------------------------------------------|
-| MaxOutputLength | int    | 200           | The maximum length of the output strings. Warning: Large values can lead to large memory usage or networking issues. |
-| Output          | string | "1"           | The signal sent when the condition is met.                                                                           |
-| FalseOutput     | string | "0"           | The signal sent when the condition is met (if empty, no signal is sent).                                             |
-| TimeFrame       | float  | 0             | The maximum amount of time between the received signals. If set to 0, the signals must be received at the same time. |
+| Attribute       | Type   | Default value | Description                                                                                                                            |
+|-----------------|--------|---------------|----------------------------------------------------------------------------------------------------------------------------------------|
+| MaxOutputLength | int    | 200           | The maximum length of the output strings. Warning: Large values can lead to large memory usage or networking issues.                   |
+| Output          | string | "1"           | The signal sent when the condition is met.                                                                                             |
+| FalseOutput     | string | "0"           | The signal sent when the condition is met (if empty, no signal is sent).                                                               |
+| Value1          | string | ""            | Used instead of the first input value if no value is received through wiring, or if the first signal input is not wired to anything.   |
+| Value2          | string | ""            | Used instead of the second input value if no value is received through wiring, or if the second signal input is not wired to anything. |
+| TimeFrame       | float  | 0             | The maximum amount of time between the received signals. If set to 0, the signals must be received at the same time.                   |
 
 This component also supports the attributes defined in: [ItemComponent](ItemComponent.md)
 
@@ -24,6 +26,7 @@ This component also supports the attributes defined in: [ItemComponent](ItemComp
     <input name="signal_in2" displayname="connection.signalinx~[num]=2" />
     <output name="signal_out" displayname="connection.signalout" />
     <input name="set_output" displayname="connection.setoutput" />
+    <input name="set_falseoutput" displayname="connection.setfalseoutput" />
   </ConnectionPanel>
   [...]
 </Item>

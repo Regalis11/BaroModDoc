@@ -19,7 +19,7 @@ This component also supports the attributes defined in: [Powered](Powered.md), [
 
 ## Example
 ```xml
-<Item identifier="medicalfabricator" tags="medicalfabricator,donttakeitems,dontsellitems" category="Machine" linkable="true" allowedlinks="deconstructor,medcabinet,locker,toxcontainer" scale="0.5" damagedbyexplosions="true" explosiondamagemultiplier="0.2">
+<Item identifier="medicalfabricator" tags="medicalfabricator,donttakeitems,dontsellitems,largeswappabledevice" category="Machine" linkable="true" allowedlinks="deconstructor,medcontainer,locker,toxcontainer" scale="0.5" damagedbyexplosions="true" explosiondamagemultiplier="0.2">
   <Fabricator canbeselected="true" powerconsumption="500.0" msg="ItemMsgInteractSelect">
     <GuiFrame relativesize="0.4,0.6" style="ItemUI" anchor="Center" />
     <sound file="Content/Items/Fabricators/Fabricator.ogg" type="OnActive" range="1000.0" volumeproperty="RelativeVoltage" loop="true" />

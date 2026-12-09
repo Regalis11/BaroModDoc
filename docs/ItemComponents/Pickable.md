@@ -12,7 +12,7 @@ This component supports the attributes defined in: [ItemComponent](ItemComponent
   <Pickable slots="Any">
     <StatusEffect type="Always" targettype="This">
       <RemoveItem />
-      <SpawnCharacter speciesname="Defensebot" totalmaxcount="2" inheritteam="true" />
+      <SpawnCharacter speciesname="Defensebot" inheritteam="true" />
     </StatusEffect>
   </Pickable>
   [...]

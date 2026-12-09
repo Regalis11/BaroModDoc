@@ -24,6 +24,7 @@ This component also supports the attributes defined in: [ItemComponent](ItemComp
     <input name="signal_in2" displayname="connection.signalinx~[num]=2" />
     <input name="set_output" displayname="connection.setoutput" />
     <output name="signal_out" displayname="connection.signalout" />
+    <input name="set_falseoutput" displayname="connection.setfalseoutput" />
   </ConnectionPanel>
   [...]
 </Item>

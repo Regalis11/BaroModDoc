@@ -3,11 +3,14 @@
 
 ## Attributes
 
-| Attribute              | Type    | Default value | Description                                                                                                                                                                                                                   |
-|------------------------|---------|---------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| MaxForce               | float   | 500           | The amount of force exerted on the submarine when the engine is operating at full power.                                                                                                                                      |
-| PropellerPos           | Vector2 | "0.0,0.0"     | The position of the propeller as an offset from the item's center (in pixels). Determines where the particles spawn and the position that causes characters to take damage from the engine if the PropellerDamage is defined. |
-| DisablePropellerDamage | bool    | false         |                                                                                                                                                                                                                               |
+| Attribute                      | Type    | Default value | Description                                                                                                                                                                                                                   |
+|--------------------------------|---------|---------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| MaxForce                       | float   | 500           | The amount of force exerted on the submarine when the engine is operating at full power.                                                                                                                                      |
+| PropellerPos                   | Vector2 | "0.0,0.0"     | The position of the propeller as an offset from the item's center (in pixels). Determines where the particles spawn and the position that causes characters to take damage from the engine if the PropellerDamage is defined. |
+| DisablePropellerDamage         | bool    | false         |                                                                                                                                                                                                                               |
+| DisablePropellerParticles      | bool    | false         |                                                                                                                                                                                                                               |
+| RotationAffectsThrustDirection | bool    | true          |                                                                                                                                                                                                                               |
+| AllowBackwardsThrust           | bool    | true          |                                                                                                                                                                                                                               |
 
 This component also supports the attributes defined in: [Powered](Powered.md), [ItemComponent](ItemComponent.md)
 
