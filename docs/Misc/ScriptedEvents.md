@@ -1,3 +1,5 @@
+# Scripted events
+
 Scripted events are a flexible system that make various things happen in outposts or during missions. In vanilla Barotrauma, scripted events are used for the outpost events, traitor events, the faction event chains, tutorials, and to "spice up" some missions such as the jailbreak missions.
 
 There is a visual node-based editor for the scripted events, which can be accessed using the console command "eventeditor". The events can also be edited purely in XML.

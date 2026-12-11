@@ -1,15 +1,15 @@
 # Explosion
 
-
 ## Explosion
+
 Explosions are area of effect attacks that can damage characters, items and structures.
 
-This type also supports the attributes defined in: [Attack](/BaroModDoc/Misc/Attack.md)
+This type also supports the attributes defined in: [Attack](Attack.md)
 
 ### Attributes
 
 | Attribute                | Type     | Default value                                                                                 | Description                                                                                                                     |
-|--------------------------|----------|-----------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------|
+| ------------------------ | -------- | --------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
 | force                    | float    | 0                                                                                             | How much force the explosion applies to the characters.                                                                         |
 | sparks                   | bool     | Same as showEffects                                                                           | Whether a spark particle effect is created when the explosion happens.                                                          |
 | shockwave                | bool     | Same as showEffects                                                                           | Whether a shockwave particle effect is created when the explosion happens.                                                      |
@@ -37,5 +37,3 @@ This type also supports the attributes defined in: [Attack](/BaroModDoc/Misc/Att
 | screenColorDuration      | float    | 0.1                                                                                           | How long the screen color effect lasts.                                                                                         |
 | flashRange               | float?   | 100                                                                                           | How large the light source created by the explosion is.                                                                         |
 | showEffects              | bool     | true                                                                                          | Used to enable all particle effects without having to specify them one by one.                                                  |
-
-

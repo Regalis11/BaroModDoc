@@ -170,7 +170,7 @@ Effects are the primary way to add functionality to afflictions.
 
 | Element      | Type                                             | Description                                                                  |
 |--------------|--------------------------------------------------|------------------------------------------------------------------------------|
-| statuseffect | [StatusEffect](/BaroModDoc/Misc/StatusEffect.md) | statuseffects applied on the character when the affliction is active         |
+| statuseffect | [StatusEffect](../Misc/StatusEffect.md) | statuseffects applied on the character when the affliction is active         |
 | abilityflag  | [AppliedAbilityFlag](#appliedabilityflag)        | Enables the specified flag on the character as long as the effect is active. |
 
 
