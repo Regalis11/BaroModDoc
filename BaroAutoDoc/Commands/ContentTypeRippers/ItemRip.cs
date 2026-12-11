@@ -239,8 +239,13 @@ sealed class ItemRip : Command
                 exampleSection.Title = "Example";
                 exampleSection.Body.Components.Add(Page.CodeBlock.FromXElement(example)
                     .PostProcess(s => s.Replace("<__OMISSION__ />", "[...]")));
-                File.WriteAllText(Path.Combine("ItemComponents", $"{node.Name}.md"), page.ToMarkdown());
             }
+            else
+            {
+                Console.WriteLine($"{node.Name} has no example");
+            }
+
+            File.WriteAllText(Path.Combine("ItemComponents", $"{node.Name}.md"), page.ToMarkdown());
         }
         
         //Write a list of non-abstract components first in inheritance order, then alphabetical
