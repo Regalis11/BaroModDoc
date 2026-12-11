@@ -251,7 +251,7 @@ sealed class ItemRip : Command
         {
             if (!node.IsAbstract)
             {
-                list.Items.Add(new Page.Hyperlink($"ItemComponents/{node.Name}.md", node.Name));
+                list.Items.Add(new Page.Hyperlink($"../ItemComponents/{node.Name}.md", node.Name));
             }
 
             foreach (var child in node.Children.OrderBy(c => c.Name))
