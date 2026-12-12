@@ -215,7 +215,7 @@ As of v1.15.38.0, the game supports the following item component types:
 - [ItemLabel](../ItemComponents/ItemLabel.md)
 - [Ladder](../ItemComponents/Ladder.md)
 - [LevelResource](../ItemComponents/LevelResource.md)
-- `LinkedControllerCharacterComponent`
+- [LinkedControllerCharacterComponent](../ItemComponents/LinkedControllerCharacterComponent.md)
 - [MemoryComponent](../ItemComponents/MemoryComponent.md)
 - [ModuloComponent](../ItemComponents/ModuloComponent.md)
 - [MotionSensor](../ItemComponents/MotionSensor.md)
@@ -261,7 +261,7 @@ As of v1.15.38.0, the game supports the following item component types:
 - [RepairTool](../ItemComponents/RepairTool.md)
 - [Rope](../ItemComponents/Rope.md)
 - [Scanner](../ItemComponents/Scanner.md)
-- `SelectiveColliderComponent`
+- [SelectiveColliderComponent](../ItemComponents/SelectiveColliderComponent.md)
 - [SignalCheckComponent](../ItemComponents/SignalCheckComponent.md)
 - [SmokeDetector](../ItemComponents/SmokeDetector.md)
 - [StatusHUD](../ItemComponents/StatusHUD.md)
