@@ -1,6 +1,8 @@
 ---
 title: Barotrauma modding guide
 ---
+# Barotrauma modding guide
+
 Hello and welcome to modding Barotrauma!
 
 The goal of this guide is, eventually, to provide a baseline documentation of everything in Barotrauma that can be modified, so you would not need to go digging through our code to find out how things work. The guide also attempts to explain some of the basics of modding Barotrauma; this is done in the XML section of the guide.

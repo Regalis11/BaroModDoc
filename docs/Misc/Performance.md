@@ -1,3 +1,5 @@
+# Performance
+
 When creating custom content for Barotrauma, there are some things you should be aware of to ensure your mod runs as well as possible and doesn't cause any unnecessary performance problems.
 
 In general, large numbers of things that need to be updated very frequently tend to be bad for performance. StatusEffects in particular can easily cause a noticeable performance hit if not used carefully, and/or if there's for example a very large number of items that are all executing StatusEffects. Here's some tips for making StatusEffects as performant as possible:

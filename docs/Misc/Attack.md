@@ -69,6 +69,6 @@ The limb attacks can also be used by the player, when they control a monster or 
 |-----------------|--------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | particleemitter | ParticleEmitter                                  | Particle emitter to use when the attack deals damage.                                                                                                                                                            |
 | sound           | RoundSound                                       | Sound to play when the attack deals damage.                                                                                                                                                                      |
-| statuseffect    | [StatusEffect](/BaroModDoc/Misc/StatusEffect.md) | StatusEffects to apply when the attack triggers.<br/>StatusEffect types of 'OnUse' are executed always, 'OnFailure' only when the attack doesn't deal damage and 'OnSuccess' executes when some damage is dealt. |
+| statuseffect    | [StatusEffect](StatusEffect.md) | StatusEffects to apply when the attack triggers.<br/>StatusEffect types of 'OnUse' are executed always, 'OnFailure' only when the attack doesn't deal damage and 'OnSuccess' executes when some damage is dealt. |
 
 

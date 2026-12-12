@@ -1,17 +1,23 @@
 ---
 has_toc: true
 ---
+
 # Item
+
 <sup>Relevant files: [[Shared:ItemFile.cs]](https://github.com/Regalis11/Barotrauma/blob/master/Barotrauma/BarotraumaShared/SharedSource/ContentManagement/ContentFile/ItemFile.cs) [[Shared:ItemPrefab.cs]](https://github.com/Regalis11/Barotrauma/blob/master/Barotrauma/BarotraumaShared/SharedSource/Items/ItemPrefab.cs)</sup>
+
 - **Required by core package:** Yes
 
 This content type is used to define various interactables, namely machinery and items that can be picked up.
 
 ## Attributes
+
 Each XML element that defines an item must have at least the following attribute:
+
 - `identifier`: This is used to be able to make references to the item, as well as determine what to remove when [overriding](../Intro/Overrides.md). If `nameidentifier` and `name` are not defined, it is also used to fetch the name and description of the item from a [Text content file](Text.md) using the tags `entityname.[identifier]` and `entitydescription.[identifier]`.
 
 The following attributes can also be defined:
+
 - `nameidentifier`: If defined, this is the tag used to fetch the item's name.
 - `fallbacknameidentifier`: If defined, this is used as a fallback if the tag given by `nameidentifier` is not defined for the current language.
 - `descriptionidentifier`: If defined, this is the tag used to fetch the item's description.
@@ -83,7 +89,9 @@ The following attributes can also be defined:
 - `Scale` : `float`
 
 ## Child elements
+
 Each XML element that defines an item can have the following child elements:
+
 - `sprite`: Defines what and how the item is drawn in the game. `texture` specifies the path to the texture file. `sourcerect` defines the section of the texture in pixels (x, y, width, height). `depth` is used for determining which objects are drawn in front and which behind them. Depth ranges from 0 to 1, where 0 is at the front and 1 is at the back. `origin` defines the center point of the sprite relative to the item position.
   - Example:
 
@@ -171,11 +179,13 @@ Each XML element that defines an item can have the following child elements:
 ```
 
 ### Item component types
+
 On top of the previously mentioned child elements, items also consist of one or more "item components" that determine the functionality of the item. For example, an item could have a "[Holdable](../ItemComponents/Holdable.md)" component that makes it possible to hold it in your hands and an "[ItemContainer](../ItemComponents/ItemContainer.md)" component that lets you contain other items inside it.
 
 If you are familiar with Unity, you can think of items as Unity's GameObjects, and item components as the Components attached to the GameObjects.
 
 As of v1.15.38.0, the game supports the following item component types:
+
 - [ItemComponent](../ItemComponents/ItemComponent.md)
 - [AdderComponent](../ItemComponents/AdderComponent.md)
 - [DivideComponent](../ItemComponents/DivideComponent.md)
